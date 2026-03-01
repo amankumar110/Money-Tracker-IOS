@@ -8,7 +8,11 @@
 import UIKit
 
 class TwoColumnCell: UITableViewCell {
-
+    
+    
+    @IBOutlet weak var transactionTitleLabel: UILabel!
+    @IBOutlet weak var transactionAmountLabel: UILabel!
+    
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
