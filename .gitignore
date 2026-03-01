@@ -1,0 +1,29 @@
+# Xcode
+#
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.playgroundpad
+*.xcuserstate
+
+# Bundle identifiers
+*.xcscheme
+!default.xcscheme
+
+# User settings
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+#
+.DS_Store
+*.swp
+*.lock
+
+# Pods (Uncomment if you use CocoaPods)
+# Pods/
+# *.xcworkspace

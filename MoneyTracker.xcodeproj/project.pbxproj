@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		590913E72F54364900E6244B /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 590913E62F54364900E6244B /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		590913E62F54364900E6244B /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		5936C3172F4DB658006C9E93 /* MoneyTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoneyTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -45,6 +50,7 @@
 		5936C30E2F4DB658006C9E93 = {
 			isa = PBXGroup;
 			children = (
+				590913E62F54364900E6244B /* .gitignore */,
 				5936C3192F4DB658006C9E93 /* MoneyTracker */,
 				5936C3182F4DB658006C9E93 /* Products */,
 			);
@@ -122,6 +128,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				590913E72F54364900E6244B /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
